@@ -164,9 +164,9 @@ Breakdown of the 150 questions:
 
 ### Some images
 
-![Apperçu](images\RAG1.png)
-![Apperçu](images\RAG2.png)
-![Apperçu](images\RAG3.png)
+![Apperçu](images/RAG1.png)
+![Apperçu](images/RAG2.png)
+![Apperçu](images/RAG3.png)
 
 
 ## Author
