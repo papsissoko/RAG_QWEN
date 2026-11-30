@@ -1,0 +1,2 @@
+[flake8]
+extend_ignore = E501,E271,E203,E128,E302,F821,E401,E303,W292,W291

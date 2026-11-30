@@ -1,0 +1,36 @@
+repos:
+
+  - repo: https://github.com/psf/black
+    rev: 24.3.0
+    hooks:
+     - id: black
+       language_version: python3.12
+
+
+  - repo: https://github.com/PyCQA/flake8
+    rev: 7.0.0
+    hooks:
+    - id: flake8
+
+
+
+  - repo: https://github.com/econchick/interrogate
+    rev :  1.7.0
+    hooks:
+      - id: interrogate
+        args: ["--fail-under=0"]
+        additional_dependencies: ["setuptools"]
+
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.5.0
+    hooks:
+     - id: trailing-whitespace
+     - id: check-yaml
+     #- id: check-docstring
+     - id: check-toml
+     - id: check-merge-conflict
+     - id: debug-statements  # automatically  detect  print() and breakpoint
+     - id: check-added-large-files
+       args: ["--maxkb", "700"] #block  a file if heavy  than  700Kb
+

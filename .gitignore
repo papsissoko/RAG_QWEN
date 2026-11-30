@@ -1,0 +1,7 @@
+__pycache__
+miniwikepedia/
+dataset/
+
+*.pdf
+*.lance
+chunk.csv

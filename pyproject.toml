@@ -1,0 +1,47 @@
+[project]
+name = "rag-pap7"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "papsissoko", email = "papsissoko77@gmail.com"}
+]
+requires-python = ">=3.11,<3.14.1 || >3.14.1"
+dependencies = [
+    "transformers (>=5.20.2,<6.0.0)",
+    "pandas (>=3.1.0,<4.0.0)",
+    "huggingface-hub (>=2.2.0,<3.0.0)",
+    "pyarrow (>=26.0.0,<27.0.0)",
+    "openai (>=3.37.0,<4.0.0)",
+    "accelerate (>=1.15.0,<2.0.0)",
+    "lancedb (>=0.40.0,<0.41.0)",
+    "sentence-transformers (>=6.2.0,<7.0.0)",
+    "torch (>=2.7.0)",
+    "pre-commit (>=4.7.0,<5.0.0)",
+    "datasets (>=5.1.0,<6.0.0)",
+    "fastapi (>=0.165.0,<0.166.0)",
+    "uvicorn (>=0.54.0,<0.55.0)",
+    "streamlit (>=1.67.0,<2.0.0)",
+    "matplotlib (>=3.11.2,<4.0.0)",
+]
+
+[[tool.poetry.source]]
+name = "pytorch-gpu"
+url = "https://download.pytorch.org/whl/cu128"  # CUDA 12.8 requis pour la série RTX 50
+priority = "explicit"
+
+[tool.poetry.dependencies]
+torch = { source = "pytorch-gpu" }
+[tool.poetry]
+packages =[
+    {include = "Processing"},
+    {include = "Retrieval"},
+    {include = "LLM"}
+]
+
+[server]
+fileWatcherType = "none"
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
