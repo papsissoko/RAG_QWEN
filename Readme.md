@@ -60,7 +60,7 @@ flowchart LR
 ### Installation
 
 ```bash
-git clone https://github.com/papsissoko/<repo-name>.git
+git clone https://github.com/papsissoko/RAG_QWEN.git
 cd <repo-name>
 poetry install
 poetry run pre-commit install
