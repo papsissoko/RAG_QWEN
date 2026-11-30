@@ -69,8 +69,9 @@ poetry install
 poetry run pre-commit install
 ```
 ### Run the dashboard 
+```bash
 poetry run streamlit run "App_web\streamlit\main.py"
-
+```
 ### Run the pipeline
 
 Edit the question in `main.py`, then:
