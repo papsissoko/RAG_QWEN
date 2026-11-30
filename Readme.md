@@ -10,9 +10,9 @@ The focus of the project is **measurement**. The judge was audited against its o
 
 ```mermaid
 flowchart LR
-    Q[User question] --> R[Question reformulation<br/>LLM]
+    Q[User question] --> R[Question reformulation<br/>Qwen/Qwen2.5-3B-Instruct]
     R --> S[Retrieval<br/>embeddings + LanceDB]
-    S --> G[Generation<br/>Qwen, cited passages]
+    S --> G[Generation<br/>Qwen/Qwen3-4B, cited passages]
     G --> A[Answer with citations]
     S -.-> H[Answer hit rate<br/>deterministic]
     A -.-> J[LLM-as-judge<br/>ibm-granite/granite-4.1-3b]
