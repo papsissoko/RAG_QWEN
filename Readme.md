@@ -61,9 +61,8 @@ flowchart LR
 
 ```bash
 git clone https://github.com/papsissoko/RAG_QWEN.git
-cd <repo-name>
+cd RAG_QWEN
 poetry install
-poetry run pre-commit install
 ```
 
 ### Run the pipeline
@@ -71,7 +70,7 @@ poetry run pre-commit install
 Edit the question in `main.py`, then:
 
 ```bash
-poetry run python main.py
+poetry run streamlit run App_web\streamlit\main.py
 ```
 
 The script prints a warning when the reformulated question differs from the original one.
