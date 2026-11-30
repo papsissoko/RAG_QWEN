@@ -142,6 +142,8 @@ A judge model compares each generated answer with the reference and returns JSON
 
 Breakdown of the 150 questions:
 
+![Graphique](images/fig_judge_as_llm.png)
+
 | Case | Count | Share |
 |---|---|---|
 | Good RAG (correct and grounded) | 121 | 80.7% |
