@@ -19,7 +19,7 @@ flowchart LR
 ```
 
 1. **Reformulation**: an LLM rewrites the question into a standalone query.
-2. **Retrieval**: the query is embedded with a sentence-transformers model and matched against a LanceDB index. **TODO: embedding model, chunking strategy, chunk size and overlap, and the value of k.**
+2. **Retrieval**: the query is embedded with a sentence-transformers model and matched against a LanceDB index.
 3. **Generation**: a Qwen model answers only from the retrieved passages and cites them (`[Passage 1]`). If the passages do not contain the answer, it says so.
 4. **Evaluation**: retrieval is scored with a deterministic answer hit rate, generation with an LLM judge.
 
@@ -31,7 +31,7 @@ flowchart LR
 | Deep learning | PyTorch (CUDA 12.8 wheels, required for RTX 50 series), Hugging Face Transformers, Accelerate |
 | Retrieval | sentence-transformers, LanceDB, pyarrow |
 | Data | pandas, Hugging Face Datasets |
-| Models | `Qwen/Qwen2.5-3B-Instruct` and `Qwen/Qwen3-4B` (**TODO: state which one reformulates and which one generates**), judge: `ibm-granite/granite-4.1-3b` |
+| Models | `Qwen/Qwen2.5-3B-Instruct` and `Qwen/Qwen3-4B`, judge: `ibm-granite/granite-4.1-3b` |
 | Tooling | Poetry, pre-commit (black, flake8, interrogate, standard hooks) |
 
 ## Repository structure
@@ -41,7 +41,7 @@ flowchart LR
 ├── LLM/                    # generator (Qwen) wrapper
 ├── Retrieval/              # search over the vector index
 ├── Conversational_query/   # question reformulation model
-├── Processing/             # corpus processing and indexing (TODO: confirm)
+├── Processing/             # corpus processing and indexing 
 ├── evaluation/             # LLM-as-judge and retrieval hit-rate scripts
 ├── dataset/                # question/answer files (qa.csv, small test sets)
 ├── main.py                 # run the full pipeline on one question
