@@ -172,5 +172,5 @@ Breakdown of the 150 questions:
 ## Author
 
 Pap Sissoko, data science engineering student at IMT Nord Europe.
-[GitHub](https://github.com/papsissoko) · [LinkedIn]([https://www.linkedin.com/in/pap-sissoko](https://www.linkedin.com/in/pap-sissoko-963107282/))
+[GitHub](https://github.com/papsissoko) · [LinkedIn](https://www.linkedin.com/in/pap-sissoko-963107282/)
 
