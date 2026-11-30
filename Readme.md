@@ -68,6 +68,8 @@ cd RAG_QWEN
 poetry install
 poetry run pre-commit install
 ```
+### Run the dashboard 
+poetry run streamlit run "App_web\streamlit\main.py"
 
 ### Run the pipeline
 
