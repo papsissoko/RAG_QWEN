@@ -144,16 +144,6 @@ Breakdown of the 150 questions:
 
 ![Graphique](images/fig_judge_as_llm.png)
 
-| Case | Count | Share |
-|---|---|---|
-| Good RAG (correct and grounded) | 121 | 80.7% |
-| Retrieval problem (incorrect but grounded) | 12 | 8.0% |
-| Wrong generation (partially correct, grounded) | 7 | 4.7% |
-| Response not justified (`grounded` missing) | 5 | 3.3% |
-| At least one reference not supported | 4 | 2.7% |
-| Judge parsing error (no score) | 1 | 0.7% |
-
-
 ## Limitations
 
 - **The judge is not validated against human labels.** Its decisions should be checked on a labeled sample (agreement rate) before any number is quoted as a final score.
