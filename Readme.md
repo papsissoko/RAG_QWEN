@@ -10,9 +10,9 @@ The focus of the project is **measurement**. The judge was audited against its o
 
 ```mermaid
 flowchart LR
-    Q[User question] --> R[Question reformulation<br/>Qwen/Qwen2.5-3B-Instruct]
+    Q[User question] --> R[Question reformulation<br/>LLM]
     R --> S[Retrieval<br/>embeddings + LanceDB]
-    S --> G[Generation<br/>Qwen/Qwen3-4B, cited passages]
+    S --> G[Generation<br/>Qwen, cited passages]
     G --> A[Answer with citations]
     S -.-> H[Answer hit rate<br/>deterministic]
     A -.-> J[LLM-as-judge<br/>ibm-granite/granite-4.1-3b]
@@ -60,9 +60,10 @@ flowchart LR
 ### Installation
 
 ```bash
-git clone https://github.com/papsissoko/RAG_QWEN.git
-cd RAG_QWEN
+git clone https://github.com/papsissoko/<repo-name>.git
+cd <repo-name>
 poetry install
+poetry run pre-commit install
 ```
 
 ### Run the pipeline
@@ -70,7 +71,7 @@ poetry install
 Edit the question in `main.py`, then:
 
 ```bash
-poetry run streamlit run App_web\streamlit\main.py
+poetry run python main.py
 ```
 
 The script prints a warning when the reformulated question differs from the original one.
@@ -169,6 +170,3 @@ Breakdown of the 150 questions:
 Pap Sissoko, data science engineering student at IMT Nord Europe.
 [GitHub](https://github.com/papsissoko) · [LinkedIn](https://www.linkedin.com/in/pap-sissoko)
 
-#   R A G _ Q W E N 
- 
- 
