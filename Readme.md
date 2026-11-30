@@ -92,7 +92,7 @@ poetry run python evaluation/LLM_as_judge.py
 poetry run python evaluation/Hit_rate.py
 ```
 
-**GPU memory note.** With 8 GB of VRAM, a 4B generator and a 3.8B judge in half precision do not fit together. Run the stages one after the other, free the GPU between them (`del model; gc.collect(); torch.cuda.empty_cache()`), or use 4-bit quantization.
+**GPU memory note.** With 8 GB of VRAM, a 4B generator and a 3B judge in half precision do not fit together. Run the stages one after the other, free the GPU between them (`del model; gc.collect(); torch.cuda.empty_cache()`), or use 4-bit quantization.
 
 ## Evaluation
 
