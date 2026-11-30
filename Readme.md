@@ -148,13 +148,11 @@ Breakdown of the 150 questions:
 
 ## Limitations
 
-- **Small evaluation set for generation**: 50 questions, so the confidence interval is about 25 points wide. Differences of a few points are not meaningful.
 - **The judge is not validated against human labels.** Its decisions should be checked on a labeled sample (agreement rate) before any number is quoted as a final score.
-- **Small judge model**: a 3.8B judge is fragile on negations and nuanced yes/no answers.
+- **Small judge model**: a 3B judge is fragile on negations and nuanced yes/no answers.
 - **Retrieval metric is a proxy** (see above) and is only meaningful for questions whose answer is a span of text.
 - **Some questions are not answerable in isolation** (for example "What is named after him?"), which is a property of the dataset and not of the system.
 - **No ablation yet** on the reformulation step, so its benefit is not measured.
-- The `grounded` field is requested from the judge but is not yet stored in the output CSV.
 
 
 
