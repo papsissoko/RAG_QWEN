@@ -45,9 +45,11 @@ flowchart LR
 ├── Processing/             # corpus processing and indexing 
 ├── evaluation/             # LLM-as-judge and retrieval hit-rate scripts
 ├── dataset/                # question/answer files (qa.csv, small test sets)
+├── images/                 # images of dashboard, and generation score
 ├── main.py                 # run the full pipeline on one question
 ├── pyproject.toml          # dependencies (Poetry)
-└── .pre-commit-config.yaml
+├── .pre-commit-config.yaml 
+└── .flake8                 # flake8 config  
 ```
 
 ## Getting started
