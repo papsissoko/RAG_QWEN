@@ -38,6 +38,7 @@ flowchart LR
 
 ```
 .
+├── App_web/                # Chatbot dashboard
 ├── LLM/                    # generator (Qwen) wrapper
 ├── Retrieval/              # search over the vector index
 ├── Conversational_query/   # question reformulation model
